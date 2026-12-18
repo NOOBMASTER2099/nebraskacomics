@@ -203,8 +203,11 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);f
 .online-card h3{font-family:Bangers,cursive;font-size:34px;letter-spacing:1px;color:#fff;margin-bottom:8px;line-height:1}
 .online-card p{color:#d4d0c8;max-width:460px}
 .online-card .actions{margin-top:4px}
+.shop-teaser-split{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:center}
+.shop-teaser-photo{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#0a0a0c}
+.shop-teaser-photo img{width:100%;height:auto;display:block}
 @media(max-width:860px){
-  .online-grid{grid-template-columns:1fr}
+  .online-grid,.shop-teaser-split{grid-template-columns:1fr}
   .shop-thumbs{grid-template-columns:repeat(2,1fr)}
   .shop-thumbs.shop-thumbs-3{grid-template-columns:repeat(3,1fr);gap:8px}
 }
@@ -328,16 +331,17 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);f
 
 
   <section class="wrap" id="3d-prints">
-    <div class="shop-teaser">
-      <div class="shop-teaser-top">
-        <div>
-          <h2 class="section-title">3D Prints &amp; Comic Accessories</h2>
-          <p class="section-sub">Original comic accessories and custom builds by Lincoln Print Lab — wall mounts, graded-slab stands, short-box dividers, display stands, and on-demand printing.</p>
+    <div class="shop-teaser shop-teaser-split">
+      <div>
+        <h2 class="section-title">3D Prints &amp; Comic Accessories</h2>
+        <p class="section-sub" style="margin-bottom:20px">Original comic accessories and custom builds by Lincoln Print Lab — raw comic &amp; CGC graded-slab stands (custom logos available), wall mounts, short-box dividers, and on-demand printing.</p>
+        <div class="shop-teaser-actions">
+          <a class="btn btn-primary" href="https://lincolnprintlab.com" target="_blank" rel="noopener">Visit Lincoln Print Lab</a>
+          <a class="btn btn-ghost" href="https://lincolnprintlab.com/quote.html" target="_blank" rel="noopener">Get an instant quote</a>
         </div>
       </div>
-      <div class="shop-teaser-actions">
-        <a class="btn btn-primary" href="https://lincolnprintlab.com" target="_blank" rel="noopener">Visit Lincoln Print Lab</a>
-        <a class="btn btn-ghost" href="https://lincolnprintlab.com/quote.html" target="_blank" rel="noopener">Get an instant quote</a>
+      <div class="shop-teaser-photo">
+        <img src="/img/3d-prints/comic-stands.jpg" alt="Custom 3D-printed raw comic and CGC slab display stands by Lincoln Print Lab" loading="lazy" />
       </div>
     </div>
   </section>
