@@ -183,7 +183,28 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);f
 .shop-thumb.is-dark img{object-fit:contain;padding:6px;background:#0a0a0c}
 .shop-teaser-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .shop-teaser-actions .btn-primary{padding:16px 28px;font-size:16px}
+.online-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:16px}
+.online-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px;
+  display:flex;flex-direction:column;justify-content:space-between;gap:20px;
+  transition:border-color .15s ease;
+}
+.online-card:hover{border-color:var(--red-hot)}
+.online-card.is-featured{
+  border-color:var(--red);
+  background:linear-gradient(180deg,#18090c 0%,#121214 100%);
+}
+.online-badge{
+  display:inline-block;font-family:Oswald,sans-serif;letter-spacing:.14em;text-transform:uppercase;
+  font-size:12px;color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:999px;
+  padding:4px 12px;margin-bottom:12px;
+}
+.online-card.is-featured .online-badge{border-color:var(--red-hot);color:var(--red-hot)}
+.online-card h3{font-family:Bangers,cursive;font-size:34px;letter-spacing:1px;color:#fff;margin-bottom:8px;line-height:1}
+.online-card p{color:#d4d0c8;max-width:460px}
+.online-card .actions{margin-top:4px}
 @media(max-width:860px){
+  .online-grid{grid-template-columns:1fr}
   .shop-thumbs{grid-template-columns:repeat(2,1fr)}
   .shop-thumbs.shop-thumbs-3{grid-template-columns:repeat(3,1fr);gap:8px}
 }
@@ -275,6 +296,33 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);f
       <article class="card"><h3>Buy</h3><p>Modern hits, vintage runs, CGC slabs, keys, toys, and collectables — $1 bins to high-grade keys, restocked weekly.</p></article>
       <article class="card"><h3>Sell</h3><p>Got books to move? Send photos of your stack to <a href="mailto:appraise@nebraskacomics.com?subject=Appraisal%20request">appraise@nebraskacomics.com</a> or text <a href="sms:+14024135332">402-413-5332</a> (no booth drop-offs).</p></article>
       <article class="card"><h3>Trade</h3><p>We love making deals. Expand your run, clear space, and leave with something you actually want.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap" id="shop-online" style="padding-top:12px">
+    <h2 class="section-title">Shop Online</h2>
+    <p class="section-sub">Catch our live comic auctions or browse buy-it-now keys anytime — packed in rigid mailers and shipped fast from Lincoln.</p>
+    <div class="online-grid">
+      <article class="online-card is-featured">
+        <div>
+          <span class="online-badge">Live Shows · Weekly</span>
+          <h3>Whatnot</h3>
+          <p>Live comic auctions, graded slabs, keys, and bundled deals every week. Follow the channel so you get pinged when we go live.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://www.whatnot.com/user/nebraskacomics" target="_blank" rel="noopener">Shop on Whatnot</a>
+        </div>
+      </article>
+      <article class="online-card">
+        <div>
+          <span class="online-badge">Buy It Now · 24/7</span>
+          <h3>eBay</h3>
+          <p>Hunt specific single issues, key books, variants, and slabs anytime. Fixed prices and auctions shipped nationwide.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-ghost" href="https://www.ebay.com/usr/nebraskacomics" target="_blank" rel="noopener">Shop on eBay</a>
+        </div>
+      </article>
     </div>
   </section>
 
