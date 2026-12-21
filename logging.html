@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nebraska Comics — Logging Station</title>
+<style>
+body{background:#0b0b10;color:#f2f2f2;font-family:system-ui,sans-serif;margin:0;padding:16px}
+h1{margin:0 0 4px;font-size:28px}.sub{color:#aaa;margin-bottom:14px}
+.wrap{display:grid;grid-template-columns:2fr 1fr;gap:16px}@media(max-width:900px){.wrap{grid-template-columns:1fr}}
+video{width:100%;background:#000;border:3px solid #e33;border-radius:12px}
+button{background:#e33;color:#fff;border:0;border-radius:10px;padding:14px 20px;font-size:18px;cursor:pointer;margin:6px 6px 0 0}
+button.alt{background:#222;border:1px solid #555}
+#status{font-size:20px;margin:12px 0;color:#8f8}
+#log{background:#15151d;border-radius:12px;padding:12px;min-height:300px}
+#log div{padding:8px;border-bottom:1px solid #2a2a35}
+#log img{width:64px;vertical-align:middle;border-radius:6px;margin-right:10px}
+.frame{position:relative}.guide{position:absolute;inset:6% 22%;border:3px dashed rgba(255,255,0,.8);border-radius:8px;pointer-events:none}
+</style></head><body>
+<h1>📚 Nebraska Comics Logging Station</h1>
+<div class="sub">Set the comic inside the yellow frame. Hold it steady — auto-capture grabs it when it stops moving. TheMuse logs it from there.</div>
+<div class="wrap"><div>
+<div class="frame"><video id="cam" autoplay playsinline muted></video><div class="guide"></div></div>
+<div id="status">Starting camera…</div>
+<button id="snap">📸 Capture now</button>
+<button id="auto" class="alt">Auto-capture: ON</button>
+<button id="dl" class="alt">Download captures</button>
+</div><div><h2>Captured</h2><div id="log"></div></div></div>
+<canvas id="cv" style="display:none"></canvas><canvas id="small" width="64" height="48" style="display:none"></canvas>
+<script>
+const cam=document.getElementById('cam'),cv=document.getElementById('cv'),sm=document.getElementById('small'),status=document.getElementById('status'),log=document.getElementById('log');
+let run=1,auto=true,last=null,stable=0,cool=0;const shots=[];
+navigator.mediaDevices.getUserMedia({video:{width:{ideal:1920},height:{ideal:1080}},audio:false})
+.then(s=>{cam.srcObject=s;status.textContent='Camera live. Set a comic in the frame.'})
+.catch(e=>{status.textContent='Camera blocked: '+e.message+' — allow camera access for this site.'});
+function capture(){
+ if(!cam.videoWidth)return;
+ cv.width=cam.videoWidth;cv.height=cam.videoHeight;
+ cv.getContext('2d').drawImage(cam,0,0);
+ const url=cv.toDataURL('image/jpeg',0.92);
+ const name='run-'+String(run).padStart(3,'0')+'.jpg';
+ shots.push({name,url});
+ const d=document.createElement('div');
+ d.innerHTML='<img src="'+url+'"><b>Run '+String(run).padStart(3,'0')+'</b> captured '+new Date().toLocaleTimeString();
+ log.prepend(d);status.textContent='Captured Run '+run+'. Next book.';
+ run++;cool=Date.now()+3000;
+}
+document.getElementById('snap').onclick=capture;
+document.getElementById('auto').onclick=e=>{auto=!auto;e.target.textContent='Auto-capture: '+(auto?'ON':'OFF')};
+document.getElementById('dl').onclick=()=>{shots.forEach(s=>{const a=document.createElement('a');a.href=s.url;a.download=s.name;a.click()})};
+setInterval(()=>{
+ if(!auto||!cam.videoWidth||Date.now()<cool)return;
+ const c=sm.getContext('2d');c.drawImage(cam,0,0,64,48);
+ const px=c.getImageData(0,0,64,48).data;
+ if(last){let diff=0;for(let i=0;i<px.length;i+=16)diff+=Math.abs(px[i]-last[i]);
+  const avg=diff/(px.length/16);
+  if(avg<2){stable++;if(stable>=4){capture();stable=0}}else stable=0;}
+ last=px;
+},700);
+</script></body></html>
