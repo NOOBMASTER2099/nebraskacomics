@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <title>Store | Nebraska Comics — Lincoln, NE</title>
-<meta name="description" content="Shop Nebraska Comics: shirts and hoodies on Bonfire, 3D wall art, comics at Timeless Treasures, and Whatnot streams. Custom plaques &amp; 3D prints at Lincoln Print Lab." />
+<meta name="description" content="Check our online inventory: comics on Whatnot and eBay, plus shirts and hoodies on Bonfire. Nebraska Comics inside Timeless Treasures, Lincoln." />
 <link rel="icon" href="https://raw.githubusercontent.com/nebraskacomics2099/website/main/logo.jpg" type="image/jpeg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -233,7 +233,19 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);f
       <div class="shop-hero-inner">
         <p class="kicker">Nebraska Comics · Official Merch</p>
         <h1>Store</h1>
-        <p class="lede">Shirts, hoodies, wall art, and comics from Lincoln. Bonfire ships the gear — wall art can be mailed or picked up out front. Custom plaques &amp; 3D prints now live at Lincoln Print Lab.</p>
+        <p class="lede">Another shop inside the shop — check our online inventory for comics, keys, and runs, plus shirts and hoodies from Lincoln.</p>
+      </div>
+    </div>
+
+    <div class="store-banner" style="margin:22px 0 8px">
+      <div>
+        <h2 class="section-title" style="margin-bottom:0">Check Our Online Inventory</h2>
+        <p>Another shop inside the shop — browse every box online, catch live auctions on Whatnot, or grab buy-it-now keys on eBay. Shipped fast from Lincoln.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="/inventory/">Browse Inventory</a>
+        <a class="btn btn-ghost" href="https://www.whatnot.com/user/nebraskacomics/shop" target="_blank" rel="noopener">Shop on Whatnot</a>
+        <a class="btn btn-ghost" href="https://www.ebay.com/sch/i.html?_ssn=nebraskacomics" target="_blank" rel="noopener">Shop on eBay</a>
       </div>
     </div>
 
@@ -241,31 +253,12 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);f
       <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
       <button type="button" class="filter-btn" data-filter="shirts" role="tab" aria-selected="false">Shirts</button>
       <button type="button" class="filter-btn" data-filter="hoodies" role="tab" aria-selected="false">Hoodies</button>
-      <button type="button" class="filter-btn" data-filter="wallart" role="tab" aria-selected="false">Wall Art</button>
       <a class="filter-btn" href="/3d-prints.html">3D Prints</a>
       <button type="button" class="filter-btn" data-filter="comics" role="tab" aria-selected="false">Comics</button>
     </div>
     <p class="checkout-note" id="bonfire-note">Shirt &amp; hoodie checkout happens on Bonfire (opens in a new tab).</p>
 
 
-    <div class="card" style="padding:0;overflow:hidden;margin-bottom:22px" data-cat-feature="wallart">
-      <div style="display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:0;align-items:stretch">
-        <div class="thumb is-dark" style="aspect-ratio:auto;min-height:220px;border-bottom:0;border-right:1px solid var(--line)">
-          <video autoplay muted loop playsinline poster="/img/wallart/group-all.jpg" style="width:100%;height:100%;object-fit:cover" aria-label="Wall art at the booth">
-            <source src="/img/wallart/we-have-wallart.mp4" type="video/mp4" />
-          </video>
-        </div>
-        <div style="padding:22px 24px;display:flex;flex-direction:column;justify-content:center;gap:8px">
-          <p class="product-meta" style="margin:0">Wall Art · In the booth</p>
-          <h3 style="font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--red-hot);margin:0">We have wall art</h3>
-          <p style="color:var(--muted);margin:0;max-width:520px">Real 3D-printed plaques on the wall at Timeless Treasures — Myers, Ghostface, Spawn, Carnage, Batman Who Laughs, and more. Text for price · pick up, delivery in town, or mailed.</p>
-          <div class="actions" style="margin-top:8px">
-            <button type="button" class="btn btn-primary btn-sm" onclick="document.querySelector('[data-filter=wallart]')?.click()">Browse wall art</button>
-            <a class="btn btn-ghost btn-sm" href="sms:+14024135332?body=I%20want%20wall%20art">Text to order</a>
-          </div>
-        </div>
-      </div>
-    </div>
 
     <div class="shop-grid" id="shop-grid">
       <!-- Bonfire shirts -->
@@ -354,206 +347,6 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);f
           <p class="product-note">Checkout on Bonfire</p>
         </div>
       </article>
-      <!-- Wall Art (top of grid) -->
-      <article class="card product-card" data-cat="wallart">
-        <div class="thumb is-dark"><img src="/img/wallart/batman-who-laughs.jpg" alt="Batman Who Laughs" /></div>
-        <div class="product-body">
-          <p class="product-meta">Wall Art · 3D Print</p>
-          <h3>Batman Who Laughs</h3>
-          <p>Die-cut wall plaque.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="sms:+14024135332?body=I%20want%20the%20Batman%20Who%20Laughs%20wall%20art">Text to order</a>
-          </div>
-          <p class="product-note">Text for price · pick up, delivery in town, or mailed</p>
-        </div>
-      </article>
-      <article class="card product-card" data-cat="wallart">
-        <div class="thumb is-dark"><img src="/img/wallart/spawn.jpg" alt="Spawn Mask" /></div>
-        <div class="product-body">
-          <p class="product-meta">Wall Art · 3D Print</p>
-          <h3>Spawn Mask</h3>
-          <p>3-color Spawn face wall art.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="sms:+14024135332?body=I%20want%20the%20Spawn%20Mask%20wall%20art">Text to order</a>
-          </div>
-          <p class="product-note">Text for price · pick up, delivery in town, or mailed</p>
-        </div>
-      </article>
-      <article class="card product-card" data-cat="wallart">
-        <div class="thumb is-dark"><img src="/img/wallart/carnage.jpg" alt="Carnage" /></div>
-        <div class="product-body">
-          <p class="product-meta">Wall Art · 3D Print</p>
-          <h3>Carnage</h3>
-          <p>Die-cut Carnage wall art.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="sms:+14024135332?body=I%20want%20the%20Carnage%20wall%20art">Text to order</a>
-          </div>
-          <p class="product-note">Text for price · pick up, delivery in town, or mailed</p>
-        </div>
-      </article>
-      <article class="card product-card" data-cat="wallart">
-        <div class="thumb is-dark"><img src="/img/wallart/plaque-punisher-spidey.jpg" alt="Friendly Neighborhood Punisher" /></div>
-        <div class="product-body">
-          <p class="product-meta">Wall Art · 3D Print</p>
-          <h3>Friendly Neighborhood Punisher</h3>
-          <p>Punisher × Spidey mashup plaque.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="sms:+14024135332?body=I%20want%20the%20Friendly%20Neighborhood%20Punisher%20wall%20art">Text to order</a>
-          </div>
-          <p class="product-note">Text for price · pick up, delivery in town, or mailed</p>
-        </div>
-      </article>
-      <article class="card product-card" data-cat="wallart">
-        <div class="thumb is-dark"><img src="/img/wallart/plaque-myers.jpg" alt="Michael Myers" /></div>
-        <div class="product-body">
-          <p class="product-meta">Wall Art · 3D Print</p>
-          <h3>Michael Myers</h3>
-          <p>Halloween Myers silhouette plaque.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="sms:+14024135332?body=I%20want%20the%20Michael%20Myers%20wall%20art">Text to order</a>
-          </div>
-          <p class="product-note">Text for price · pick up, delivery in town, or mailed</p>
-        </div>
-      </article>
-      <article class="card product-card" data-cat="wallart">
-        <div class="thumb is-dark"><img src="/img/wallart/plaque-ghostface.jpg" alt="Ghostface" /></div>
-        <div class="product-body">
-          <p class="product-meta">Wall Art · 3D Print</p>
-          <h3>Ghostface</h3>
-          <p>Scream Ghostface wall plaque.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="sms:+14024135332?body=I%20want%20the%20Ghostface%20wall%20art">Text to order</a>
-          </div>
-          <p class="product-note">Text for price · pick up, delivery in town, or mailed</p>
-        </div>
-      </article>
-      <article class="card product-card" data-cat="wallart">
-        <div class="thumb is-dark"><img src="/img/wallart/plaque-ghostface-knife.jpg" alt="Ghostface Knife" /></div>
-        <div class="product-body">
-          <p class="product-meta">Wall Art · 3D Print</p>
-          <h3>Ghostface Knife</h3>
-          <p>Ghostface knife die-cut plaque.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="sms:+14024135332?body=I%20want%20the%20Ghostface%20Knife%20wall%20art">Text to order</a>
-          </div>
-          <p class="product-note">Text for price · pick up, delivery in town, or mailed</p>
-        </div>
-      </article>
-      <article class="card product-card" data-cat="wallart">
-        <div class="thumb is-dark"><img src="/img/wallart/plaque-spaulding.jpg" alt="Captain Spaulding" /></div>
-        <div class="product-body">
-          <p class="product-meta">Wall Art · 3D Print</p>
-          <h3>Captain Spaulding</h3>
-          <p>House of 1000 Corpses-inspired plaque.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="sms:+14024135332?body=I%20want%20the%20Captain%20Spaulding%20wall%20art">Text to order</a>
-          </div>
-          <p class="product-note">Text for price · pick up, delivery in town, or mailed</p>
-        </div>
-      </article>
-      <article class="card product-card" data-cat="wallart">
-        <div class="thumb is-dark"><img src="/img/wallart/plaque-zombie-spidey.jpg" alt="Zombie Spidey" /></div>
-        <div class="product-body">
-          <p class="product-meta">Wall Art · 3D Print</p>
-          <h3>Zombie Spidey</h3>
-          <p>Zombie Spider-Man mask plaque.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="sms:+14024135332?body=I%20want%20the%20Zombie%20Spidey%20wall%20art">Text to order</a>
-          </div>
-          <p class="product-note">Text for price · pick up, delivery in town, or mailed</p>
-        </div>
-      </article>
-      <article class="card product-card" data-cat="wallart">
-        <div class="thumb is-dark"><img src="/img/wallart/venom-wallart.jpg" alt="Venom" /></div>
-        <div class="product-body">
-          <p class="product-meta">Wall Art · 3D Print</p>
-          <h3>Venom</h3>
-          <p>Die-cut Venom wall plaque.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="sms:+14024135332?body=I%20want%20the%20Venom%20wall%20art">Text to order</a>
-          </div>
-          <p class="product-note">Text for price · pick up, delivery in town, or mailed</p>
-        </div>
-      </article>
-      <article class="card product-card" data-cat="wallart">
-        <div class="thumb is-dark"><img src="/img/wallart/loki-glorious-purpose.jpg" alt="Loki Glorious Purpose" /></div>
-        <div class="product-body">
-          <p class="product-meta">Wall Art · 3D Print</p>
-          <h3>Loki Glorious Purpose</h3>
-          <p>Loki wall plaque — Glorious Purpose.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="sms:+14024135332?body=I%20want%20the%20Loki%20Glorious%20Purpose%20wall%20art">Text to order</a>
-          </div>
-          <p class="product-note">Text for price · pick up, delivery in town, or mailed</p>
-        </div>
-      </article>
-      <article class="card product-card" data-cat="wallart">
-        <div class="thumb is-dark"><img src="/img/wallart/loki-believe.jpg" alt="Loki Believe" /></div>
-        <div class="product-body">
-          <p class="product-meta">Wall Art · 3D Print</p>
-          <h3>Loki Believe</h3>
-          <p>Loki wall plaque — Believe.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="sms:+14024135332?body=I%20want%20the%20Loki%20Believe%20wall%20art">Text to order</a>
-          </div>
-          <p class="product-note">Text for price · pick up, delivery in town, or mailed</p>
-        </div>
-      </article>
-      <article class="card product-card" data-cat="wallart">
-        <div class="thumb is-dark"><img src="/img/wallart/plaque-tuxedo.jpg" alt="Tuxedo" /></div>
-        <div class="product-body">
-          <p class="product-meta">Wall Art · 3D Print</p>
-          <h3>Tuxedo</h3>
-          <p>Tuxedo mask wall plaque.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="sms:+14024135332?body=I%20want%20the%20Tuxedo%20wall%20art">Text to order</a>
-          </div>
-          <p class="product-note">Text for price · pick up, delivery in town, or mailed</p>
-        </div>
-      </article>
-      <article class="card product-card" data-cat="wallart">
-        <div class="thumb is-dark"><img src="/img/wallart/pokerchip.jpg" alt="NC Poker Chip" /></div>
-        <div class="product-body">
-          <p class="product-meta">Wall Art · 3D Print</p>
-          <h3>NC Poker Chip</h3>
-          <p>Nebraska Comics poker chip / coin.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="sms:+14024135332?body=I%20want%20the%20NC%20Poker%20Chip%20wall%20art">Text to order</a>
-          </div>
-          <p class="product-note">Text for price · pick up, delivery in town, or mailed</p>
-        </div>
-      </article>
-      
-
-      
-
-      
-
-      
-
-      
-
-
-
-
-      <article class="card product-card" data-cat="prints">
-        <div class="thumb is-dark" style="background:linear-gradient(160deg,#1a1a1c,#0c0c0e);">
-          <div style="text-align:center;padding:24px">
-            <div style="font-family:Oswald,sans-serif;letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:var(--muted)">Sister shop</div>
-            <div style="font-family:Bangers,cursive;font-size:32px;letter-spacing:1px;margin-top:12px">Lincoln Print Lab</div>
-            <div style="margin-top:14px;font-family:Oswald,sans-serif;font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid rgba(255,255,255,.35);color:#fff;display:inline-block;border-radius:999px;padding:4px 10px">Plaques · 3D prints</div>
-          </div>
-        </div>
-        <div class="product-body">
-          <p class="product-meta">Custom Prints</p>
-          <h3>Custom plaques &amp; 3D prints</h3>
-          <p>AI plaque mockups, multi-color prints, and big builds — now at Lincoln Print Lab.</p>
-          <div class="product-actions actions">
-            <a class="btn btn-primary btn-sm" href="https://lincolnprintlab.com" target="_blank" rel="noopener">lincolnprintlab.com</a>
-          </div>
-          <p class="product-note">Opens Lincoln Print Lab</p>
-        </div>
-      </article>
 
       <!-- Comics card in grid -->
       <article class="card product-card" data-cat="comics">
@@ -581,46 +374,8 @@ footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);f
 
 
 
-  <section class="wrap" id="print-lab" style="padding-top:8px">
-    <div class="store-banner">
-      <div>
-        <h2 class="section-title" style="margin-bottom:0;font-size:36px">Custom plaques &amp; 3D prints</h2>
-        <p>Name plaques with AI mockups, multi-color prints, and big builds now live at <strong style="color:#fff">Lincoln Print Lab</strong> — sister shop to Nebraska Comics.</p>
-      </div>
-      <div class="actions">
-        <a class="btn btn-primary" href="https://lincolnprintlab.com" target="_blank" rel="noopener">Visit Lincoln Print Lab</a>
-        <a class="btn btn-ghost" href="https://lincolnprintlab.com#plaques" target="_blank" rel="noopener">Design a plaque</a>
-      </div>
-    </div>
-  </section>
 
-  <section class="wrap" id="comics">
-    <div class="store-banner">
-      <div>
-        <h2 class="section-title" style="margin-bottom:0;font-size:36px">Comics at the Booth</h2>
-        <p>Graded slabs, key issues, full runs, $1 bins, toys and collectables inside Timeless Treasures, 1717 O St, Lincoln. Meet out front — text <a href="sms:+14024135332" style="color:#fff">402-413-5332</a> to set a time. Restocked weekly.</p>
-      </div>
-      <div class="actions">
-        <a class="btn btn-primary" href="https://maps.google.com/?q=1717+O+St,+Lincoln,+NE+68508" target="_blank" rel="noopener">Get directions</a>
-        <a class="btn btn-ghost" href="sms:+14024135332">Text us</a>
-      </div>
-    </div>
-  </section>
 
-  <section class="wrap" id="streams" style="padding-top:8px">
-    <h2 class="section-title">Live Streams</h2>
-    <p class="section-sub">Catch live auctions and drops on Whatnot.</p>
-    <div class="store-banner" style="margin-bottom:0">
-      <div>
-        <h3 style="font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--red-hot);margin-bottom:8px">Whatnot</h3>
-        <p style="margin-top:0">Live auctions and drops. Watch the socials for show times.</p>
-      </div>
-      <div class="actions">
-        <a class="btn btn-ghost" href="https://www.whatnot.com/user/nebraskacomics" target="_blank" rel="noopener">Watch on Whatnot</a>
-        <a class="btn btn-ghost" href="https://www.bonfire.com/store/nebraska-comics/" target="_blank" rel="noopener">Full Bonfire store</a>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer>
